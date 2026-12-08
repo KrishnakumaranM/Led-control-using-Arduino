@@ -59,6 +59,7 @@ Weighing Machines </br>
 
 ## CIRCUIT DIAGRAM
 <img width="1016" height="847" alt="image" src="https://github.com/user-attachments/assets/b9dba3b0-7933-43dd-823c-acedacb1a643" />
+
 ## PROGRAM
 ```
 void setup()
