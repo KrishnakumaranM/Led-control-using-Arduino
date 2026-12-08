@@ -58,9 +58,29 @@ Emergency Signaling System </br>
 Weighing Machines </br>
 
 ## CIRCUIT DIAGRAM
-
+<img width="1016" height="847" alt="image" src="https://github.com/user-attachments/assets/b9dba3b0-7933-43dd-823c-acedacb1a643" />
 ## PROGRAM
+```
+void setup()
+{
+  pinMode(9, OUTPUT);
+}
 
+void loop()
+{
+  digitalWrite(9, HIGH);  // LED ON
+  delay(1000);
+
+  digitalWrite(9, LOW);   // LED OFF
+  delay(1000);
+}
+```
 ## OUTPUT
+OFF
+<img width="1920" height="1200" alt="Screenshot (166)" src="https://github.com/user-attachments/assets/25efd3d9-f15a-4ebd-b684-1f72b4c24b9e" />
+ON
+<img width="1920" height="1200" alt="Screenshot (165)" src="https://github.com/user-attachments/assets/193e15d8-ee46-44c8-b262-001fb56b1199" />
 
 ## RESULT
+
+The project designed and implemented a system for LED control using an Arduino microcontroller and a push button successfully
