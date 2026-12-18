@@ -67,7 +67,7 @@ Weighing Machines </br>
 ## PROGRAM
 ```
 const int buttonPin = 2;     // the number of the pushbutton pin
-const int ledPin =  13;   
+const int ledPin =  7;   
 int buttonState = 0;  
 void setup() {
   pinMode(ledPin, OUTPUT);
