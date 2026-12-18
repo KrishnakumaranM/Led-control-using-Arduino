@@ -1,6 +1,8 @@
 # Led-control-using-Arduino
-Name:M krishna kumaran
-Reg no:212224110033
+
+# Name:M krishna kumaran
+
+# Reg no:212224110033
 
 ## AIM
 To design and implement a system for LED control using an Arduino microcontroller and a push button.
