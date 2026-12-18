@@ -1,4 +1,6 @@
 # Led-control-using-Arduino
+Name:M krishna kumaran
+Reg no:212224110033
 
 ## AIM
 To design and implement a system for LED control using an Arduino microcontroller and a push button.
@@ -62,18 +64,22 @@ Weighing Machines </br>
 
 ## PROGRAM
 ```
-void setup()
-{
-  pinMode(9, OUTPUT);
+const int buttonPin = 2;     // the number of the pushbutton pin
+const int ledPin =  13;   
+int buttonState = 0;  
+void setup() {
+  pinMode(ledPin, OUTPUT);
+  pinMode(buttonPin, INPUT);
+
 }
-
-void loop()
-{
-  digitalWrite(9, HIGH);  // LED ON
-  delay(1000);
-
-  digitalWrite(9, LOW);   // LED OFF
-  delay(1000);
+void loop() {
+ buttonState = digitalRead(buttonPin);
+  if (buttonState == HIGH) {
+    digitalWrite(ledPin, HIGH);
+  } 
+  else {
+    digitalWrite(ledPin, LOW);
+  }
 }
 ```
 ## OUTPUT
